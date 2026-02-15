@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MIDI → Litematic</title>
+  <script src="js/midi.min.js"></script>
+  <script src="js/pako.min.js"></script>
+  <script src="js/prismarine-nbt.js"></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <h2>MIDI → Litematic (100% Web)</h2>
+
+  <input type="file" id="midiFile" accept=".mid,.midi">
+  <br><br>
+  Transpose: <input type="number" id="transpose" value="0">
+  <br><br>
+
+  <button id="generateBtn">Generar .litematic</button>
+
+</body>
+</html>
